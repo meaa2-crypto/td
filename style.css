@@ -1,0 +1,25 @@
+body{
+    background-color: aqua;
+    margin: 0;
+}
+header{
+    background-color: aliceblue;
+    text-align: center;
+    padding: 20px;
+
+}
+header{
+
+}
+nav li{
+    display: inline;
+    margin: auto;
+}
+table th{
+    background-color: bisque;
+
+    
+}
+table td{
+    background-color: rgb(235, 78, 78);
+}
